@@ -1,0 +1,34 @@
+<?php if ( ! defined('BASEPATH')) exit('No direct script access allowed'); ?>
+
+ERROR - 2019-01-09 10:45:09 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 10:45:10 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 10:45:10 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:30:23 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:30:36 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:30:44 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:33:00 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:33:31 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:35:15 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:35:56 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:36:41 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:38:44 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:39:24 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:41:12 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:44:03 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:45:18 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:46:16 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:52:08 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:56:35 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 14:58:50 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 15:03:53 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 15:04:39 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 15:07:33 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 15:09:09 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 15:12:25 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 15:15:00 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 15:15:45 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 15:18:18 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 15:30:03 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 15:33:21 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 15:34:52 --> Page Missing: apple-touch-icon.png
+ERROR - 2019-01-09 15:35:47 --> Page Missing: apple-touch-icon.png

@@ -1,0 +1,9 @@
+UPDATE `default_supply` SET `unit_price` = 65  WHERE `prod_id` = 1 AND `edition` IN (200,201,202,203,204,205,206,207,208,209,210,211) AND `volume` = 25
+
+UPDATE `default_supply` SET `total` = ((supplied - s_supplied) - (returned + add_returned))* unit_price WHERE `type` = 'credit' AND `prod_id` = 1 AND `edition` IN (200,201,202,203,204,205,206,207,208,209,210,211) AND `volume` = 25
+
+UPDATE `default_supply` SET `o_total` = ((supplied - s_supplied) - (returned + add_returned))* unit_price WHERE `type` = 'credit' AND `prod_id` = 1 AND `edition` IN (200,201,202,203,204,205,206,207,208,209,210,211) AND `volume` = 25 
+
+UPDATE `default_supply` SET `total` = (supplied - s_supplied - discount)* unit_price WHERE `type` = 'booking' AND `prod_id` = 1 AND `edition` IN (200,201,202,203,204,205,206,207,208,209,210,211) AND `volume` = 25 
+
+UPDATE `default_supply` SET `o_total` = (supplied - discount)* unit_price WHERE `type` = 'booking' AND `prod_id` = 1 AND `edition` IN (200,201,202,203,204,205,206,207,208,209,210,211) AND `volume` = 25

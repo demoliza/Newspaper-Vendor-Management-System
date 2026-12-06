@@ -1,0 +1,31 @@
+<?php if ( ! defined('BASEPATH')) exit('No direct script access allowed'); ?>
+
+ERROR - 2018-12-27 10:57:15 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 10:57:17 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 10:57:17 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 10:57:18 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 10:57:18 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 10:59:21 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 11:00:48 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 11:08:11 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 11:13:14 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 11:14:53 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 11:16:09 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 11:30:06 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 11:48:20 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 11:51:17 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 11:52:18 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 11:59:48 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 12:01:31 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 17:47:53 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 17:48:18 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 17:48:55 --> Page Missing: apple-touch-icon-114x114-precomposed.png
+ERROR - 2018-12-27 17:53:43 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 17:54:30 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 17:54:41 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 17:55:50 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 18:00:05 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 18:08:12 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 18:09:38 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 18:11:45 --> Page Missing: apple-touch-icon.png
+ERROR - 2018-12-27 18:11:56 --> Page Missing: apple-touch-icon.png
